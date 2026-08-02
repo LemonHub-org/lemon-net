@@ -1,0 +1,22 @@
+name = "lemonhub-worker"
+main = "src/index.ts"
+compatibility_date = "2024-06-14"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_NAME = "LemonHub"
+
+[[r2_buckets]]
+binding = "LEMONHUB_BUCKET"
+bucket_name = "lemonhub-assets"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lemonhub_db"
+database_id = "local-lemonhub-db"
+
+# Uncomment for production with real IDs
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "lemonhub_db"
+# database_id = "your-database-id"

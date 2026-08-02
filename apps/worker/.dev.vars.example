@@ -1,0 +1,2 @@
+# Local Worker secrets (optional)
+# Currently using opaque session tokens; no secrets required.
