@@ -116,6 +116,13 @@
       -8px -8px 16px hsl(var(--neu-light) / 0.8);
   }
 
+  .neu-lemon {
+    background: linear-gradient(145deg, hsl(var(--lemon-light)), hsl(var(--lemon-dark)));
+    box-shadow:
+      5px 5px 10px hsl(var(--lemon-dark) / 0.28),
+      -5px -5px 10px hsl(var(--neu-light) / 0.75);
+  }
+
   .neu-concave {
     background: linear-gradient(145deg, hsl(var(--neu-dark) / 0.15), hsl(var(--neu-light) / 0.9));
     box-shadow:
